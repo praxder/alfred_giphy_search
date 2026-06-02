@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>bundleid</key>
-	<string>org.rightnowmedia.alfred.giphysearch</string>
+	<string>org.praxder.alfred.giphysearch</string>
 	<key>category</key>
 	<string>Internet</string>
 	<key>connections</key>
@@ -176,7 +176,7 @@
 				<key>keyword</key>
 				<string>gif</string>
 				<key>subtext</key>
-				<string>Search GIPHY · Powered by GIPHY</string>
+				<string></string>
 				<key>text</key>
 				<string>Search GIPHY</string>
 				<key>withspace</key>

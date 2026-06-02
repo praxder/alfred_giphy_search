@@ -4,7 +4,7 @@
 set -euo pipefail
 
 SRC="$(cd "$(dirname "$0")" && pwd)"
-DEST="$HOME/.sync/Alfred/Alfred.alfredpreferences/workflows/org.rightnowmedia.alfred.giphysearch"
+DEST="$HOME/.sync/Alfred/Alfred.alfredpreferences/workflows/org.praxder.alfred.giphysearch"
 
 mkdir -p "$DEST"
 rsync -a --delete \
