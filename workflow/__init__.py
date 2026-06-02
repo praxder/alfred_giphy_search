@@ -1,0 +1,1 @@
+"""Alfred GIPHY search workflow."""
