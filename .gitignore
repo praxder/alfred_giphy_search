@@ -1,0 +1,9 @@
+# Alfred runtime (holds the GIPHY API key when installed)
+prefs.plist
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store

@@ -56,4 +56,4 @@ The source in this directory is canonical. `install.sh` copies it into Alfred's 
 
 ## Attribution
 
-GIPHY's API Terms of Service require visible **"Powered By GIPHY"** attribution. It is shown in the keyword subtext and each result's subtitle. For full compliance, replace `icon.png` with the official "Powered by GIPHY" mark from GIPHY's brand resources.
+GIPHY's API Terms of Service require visible **"Powered By GIPHY"** attribution. It is shown in each result's subtitle and in the prompt before you type a query. For full compliance, replace `icon.png` with the official "Powered by GIPHY" mark from GIPHY's brand resources.
