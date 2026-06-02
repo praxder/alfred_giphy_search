@@ -8,6 +8,19 @@
 	<string>Internet</string>
 	<key>connections</key>
 	<dict>
+		<key>D4D4D4D4-4444-4444-4444-444444444444</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>A1A1A1A1-1111-1111-1111-111111111111</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
 		<key>77777777-7777-7777-7777-777777777777</key>
 		<array>
 			<dict>
@@ -68,6 +81,37 @@
 	<string>GIPHY Search</string>
 	<key>objects</key>
 	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>action</key>
+				<integer>0</integer>
+				<key>argument</key>
+				<integer>0</integer>
+				<key>focusedappvariable</key>
+				<false/>
+				<key>focusedappvariablename</key>
+				<string></string>
+				<key>hotkey</key>
+				<integer>5</integer>
+				<key>hotmod</key>
+				<integer>1572864</integer>
+				<key>hotstring</key>
+				<string>G</string>
+				<key>leftcursor</key>
+				<false/>
+				<key>modsmode</key>
+				<integer>0</integer>
+				<key>relatedAppsMode</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.hotkey</string>
+			<key>uid</key>
+			<string>D4D4D4D4-4444-4444-4444-444444444444</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
 		<dict>
 			<key>config</key>
 			<dict>
@@ -197,6 +241,7 @@ Set your GIPHY API key in the workflow's configuration before use (get one free 
 
 Usage:
   gif your search   Search GIPHY and view results in Grid View
+  ⌘⌥G               Hotkey: open Alfred prefilled with "gif " (re-record on the Hotkey object)
   Enter             Copy the GIF (animates when pasted into Slack, Messages, etc.)
   Shift+Enter       Open the GIF in your browser (plays the animation)
   Space / ⌘Y        Quick Look the GIF (plays the animation)
@@ -204,6 +249,13 @@ Usage:
 Powered by GIPHY. See README.md for setup.</string>
 	<key>uidata</key>
 	<dict>
+		<key>D4D4D4D4-4444-4444-4444-444444444444</key>
+		<dict>
+			<key>xpos</key>
+			<real>40</real>
+			<key>ypos</key>
+			<real>320</real>
+		</dict>
 		<key>77777777-7777-7777-7777-777777777777</key>
 		<dict>
 			<key>xpos</key>
@@ -312,7 +364,7 @@ Powered by GIPHY. See README.md for setup.</string>
 		<string>giphy_api_key</string>
 	</array>
 	<key>version</key>
-	<string>0.1.0</string>
+	<string>0.2.0</string>
 	<key>webaddress</key>
 	<string></string>
 </dict>

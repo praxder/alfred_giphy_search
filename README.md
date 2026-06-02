@@ -28,9 +28,15 @@ gif happy cat        Search GIPHY; results appear in a 3×3 grid
   Enter              Copy the GIF (animates when pasted)
   Shift+Enter        Open the GIF in your browser
   Space / ⌘Y         Quick Look the GIF (animated)
+
+⌘⌥G                  Global hotkey: open Alfred prefilled with "gif "
 ```
 
 Search runs when you press Enter after typing your query (not on every keystroke) to stay within GIPHY's rate limit.
+
+### Changing the hotkey
+
+The default global hotkey is **⌘⌥G**. Alfred has no shortcut field in the *Configure Workflow* panel, so to change it: Alfred → Workflows → *GIPHY Search* → double-click the **Hotkey** object (top-left of the canvas) → re-record. Editing in Alfred is fine here; just don't re-run `install.sh` afterward without copying your recorded hotkey back, since `info.plist` is canonical.
 
 ## How it works
 
